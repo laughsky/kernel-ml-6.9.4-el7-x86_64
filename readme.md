@@ -20,7 +20,7 @@ tar -zxvf kernel-6.9.4.tar.gz -C /
 ```
 
 
-### 3. Verify Volume Group (VG) Name
+### 3. Verify Volume Group (VG) Name (Unnecessary)
 The system uses the VG name to locate your root partition. Check your local VG name and ensure it matches the configuration in `/boot/grub2/grub.cfg`:
 
 Find your current system's VG name:
